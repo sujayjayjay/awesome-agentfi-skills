@@ -167,6 +167,8 @@ tools = client.get_tools(["BINANCE", "UNISWAP"])
 
 ---
 
+
+- [LearnAI — Polymarket AI Course](https://www.uselearnai.com/chat?topic=Polymarket) — Interactive AI tutor that teaches prediction market mechanics and Polymarket strategy; useful for understanding the market context your agents trade in
 ## Contributing
 
 Contributions welcome! This is a fast-moving space.
